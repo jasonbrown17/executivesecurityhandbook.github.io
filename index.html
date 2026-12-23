@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Executive's Cybersecurity Program Handbook | Jason Brown</title>
+<meta name="description" content="Executive's Cybersecurity Program Handbook by Jason Brown: twelve chapters on building a cybersecurity program, starting with your first 90 days.">
+<meta name="author" content="Jason Brown">
+<link rel="canonical" href="https://jasonbrown.us/book/">
+<meta property="og:type" content="book">
+<meta property="og:title" content="Executive's Cybersecurity Program Handbook">
+<meta property="og:description" content="Executive's Cybersecurity Program Handbook by Jason Brown: twelve chapters on building a cybersecurity program, starting with your first 90 days.">
+<meta property="og:url" content="https://jasonbrown.us/book/">
+<meta property="og:site_name" content="Jason Brown">
+<meta property="og:image" content="https://jasonbrown.us/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Book","name":"Executive's Cybersecurity Program Handbook","alternativeHeadline":"A Comprehensive Guide to Building and Operationalizing a Complete Cybersecurity Program","isbn":"9781804619230","author":{"@type":"Person","@id":"https://jasonbrown.us/#jb","name":"Jason Brown"},"publisher":{"@type":"Organization","name":"Packt"},"url":"https://jasonbrown.us/book/","sameAs":"https://www.amazon.com/dp/B0BQN5WR71"}
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+  :root {
+    --bg: #e4eaf1;
+    --surface: #f3f6fa;
+    --surface-2: #d3dce8;
+    --fg: #26303f;
+    --muted: #566274;
+    --accent: #d9624a;
+    --accent-soft: #f6d6cc;
+    --teal: #2a7a78;
+    --teal-soft: #cde5e6;
+    --line: #c3cedd;
+    --font-display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+    --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1a2230;
+      --surface: #232d3d;
+      --surface-2: #2c3849;
+      --fg: #e8edf5;
+      --muted: #a3afc2;
+      --accent: #f08a6f;
+      --accent-soft: #4a3036;
+      --teal: #6fcbc2;
+      --teal-soft: #1f3d42;
+      --line: #364458;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1a2230;
+    --surface: #232d3d;
+    --surface-2: #2c3849;
+    --fg: #e8edf5;
+    --muted: #a3afc2;
+    --accent: #f08a6f;
+    --accent-soft: #4a3036;
+    --teal: #6fcbc2;
+    --teal-soft: #1f3d42;
+    --line: #364458;
+    color-scheme: dark;
+  }
+
+
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 var(--font-body); padding: 1.5rem max(16px, env(safe-area-inset-right, 0px)) 4rem max(16px, env(safe-area-inset-left, 0px)); }
+  .wrap { max-width: 860px; margin: 0 auto; display: grid; gap: 4rem; }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.12; margin: 0; text-wrap: balance; }
+  h1 { font-size: clamp(2.3rem, 6.4vw, 3.7rem); letter-spacing: -0.02em; }
+  h2 { font-size: 1.7rem; margin-bottom: 1rem; }
+  p { margin: 0; max-width: 62ch; }
+  p + p { margin-top: 1rem; }
+  a { color: var(--fg); text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--teal); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 3rem; align-items: center; }
+  .lead { font-size: 1.15rem; margin-top: 1.2rem; }
+  .buy { display: flex; flex-wrap: wrap; gap: 0.75rem 1.4rem; align-items: center; margin-top: 1.6rem; }
+  .btn { background: var(--fg); color: var(--bg); font-weight: 700; text-decoration: none; padding: 0.7rem 1.4rem; border-radius: 99px; }
+  .btn:hover { background: var(--teal); color: var(--bg); }
+  /* Stand-in for the cover. Replace this block with <img src="cover.jpg" alt="..."> when the cover is cleared. */
+  .volume { aspect-ratio: 4 / 5; background: var(--teal-soft); border-left: 14px solid var(--teal); border-radius: 3px 8px 8px 3px; padding: 1.4rem 1.2rem; display: flex; flex-direction: column; justify-content: space-between; }
+  .volume strong { font: 700 1.5rem/1.12 var(--font-display); }
+  .toc { border-top: 2px solid var(--fg); }
+  .part { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 0.6rem 2rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+  .part h3 { font-size: 1.15rem; line-height: 1.3; }
+  .part ol { margin: 0; padding-left: 2rem; display: grid; gap: 0.45rem; }
+  .part li { padding-left: 0.4rem; }
+  .part li::marker { color: var(--teal); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .more { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.7rem; }
+  .end { background: var(--surface-2); border-radius: 18px; padding: 2rem; }
+  footer { color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--line); padding-top: 1.2rem; }
+  @media (max-width: 700px) {
+    .wrap { gap: 3rem; }
+    .hero, .part { grid-template-columns: minmax(0, 1fr); }
+    .hero { gap: 2rem; }
+    .volume { width: 190px; }
+    .volume strong { font-size: 1.15rem; }
+    .end { padding: 1.4rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="/">Jason Brown</a></nav>
+  <main class="wrap">
+  <header class="hero">
+    <div>
+      <h1>You got the security job. Now build the program.</h1>
+      <p class="lead">I wrote the Executive's Cybersecurity Program Handbook for the person who has just been put in charge of security and has to turn it into a working program. It starts with your first 90 days.</p>
+      <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B0BQN5WR71">Buy on Amazon</a><a href="https://www.booksamillion.com/p/Executives-Cybersecurity-Program-Handbook/Jason-Brown/9781804619230">Paperback at Books-A-Million</a></div>
+    </div>
+    <div class="volume"><strong>Executive's Cybersecurity Program Handbook</strong><span>Jason Brown</span></div>
+  </header>
+  <section>
+    <h2>Who it is for</h2>
+    <p>New CISOs and first-time security leaders. IT directors who were handed security on top of everything else. Practitioners who know the technical side and are moving into leadership.</p>
+    <p>You do not need a big team or a big budget to begin. You need to know what to do first and what can wait.</p>
+  </section>
+  <section>
+    <h2>What is inside</h2>
+    <div class="toc">
+<div class="part"><h3>Getting your program off the ground</h3><ol start="1"><li>The First 90 Days</li><li>Choosing the Right Cybersecurity Framework</li><li>Cybersecurity Strategic Planning through the Assessment Process</li></ol></div>
+<div class="part"><h3>Administrative cybersecurity controls</h3><ol start="4"><li>Establishing Governance through Policy</li><li>The Security Team</li><li>Risk Management</li><li>Incident Response</li><li>Security Awareness and Training</li></ol></div>
+<div class="part"><h3>Technical controls</h3><ol start="9"><li>Network Security</li><li>Computer and Server Security</li><li>Securing Software Development through DevSecOps</li><li>Testing Your Security and Building Metrics</li></ol></div>
+    </div>
+  </section>
+  <section>
+    <h2>Why I wrote it</h2>
+    <p>I would not be where I am today without the help of others. Throughout my career, people have given me opportunities to better myself and helped me along the way. This book was my chance to give back.</p>
+    <p>While working at Data Protection Partners, I was asked to help a company meet its cybersecurity objectives. I had to leave halfway through, but I still wanted to help. So I wrote this book for other people in that spot, to help them maneuver the intricacies of a business and get ahead on what they need for a program.</p>
+    <p>I am also a big believer in open source, which is why I program (or at least attempt to) on the side. My code may not be the best, but I do try to <a href="https://github.com/jasonbrown17">offer it to others</a>.</p>
+  </section>
+  <section>
+    <h2>Where I have done this</h2>
+    <p>I have spent more than twenty years in cybersecurity. I was CISO at Merit Network, where I founded a CISO-as-a-Service program that grew from one pilot to 15 clients. At Aebi Schmidt Group, formerly The Shyft Group, we took cybersecurity maturity from 0.49 to 2.49 on a 5.0 scale in three years.</p>
+  </section>
+  <section>
+    <h2>Not sure yet?</h2>
+    <ul class="more">
+      <li><a href="https://www.amazon.com/dp/B0BQN5WR71#customerReviews">Read the reviews on Amazon</a></li>
+      <li><a href="https://www.youtube.com/watch?v=mxaP9hKJkHc">A short video interview about the book</a>, with Cyber Material</li>
+      <li><a href="https://itinthed.com/31373/security-in-ai-with-jason-brown-it-in-the-d-474/">Security in AI</a>, a podcast with IT in the D where the handbook comes up</li>
+      <li><a href="/articles/building-a-successful-cybersecurity-program/">Building a Successful Cybersecurity Program</a>, from my blog</li>
+    </ul>
+  </section>
+  <section class="end">
+    <h2>Start with chapter one</h2>
+    <p>Published by Packt. Paperback ISBN 9781804619230.</p>
+    <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B0BQN5WR71">Buy on Amazon</a><a href="https://www.booksamillion.com/p/Executives-Cybersecurity-Program-Handbook/Jason-Brown/9781804619230">Paperback at Books-A-Million</a></div>
+  </section>
+  <section>
+    <h2>Also by me</h2>
+    <p><a href="https://www.amazon.com/dp/183546307X">Unveiling the NIST Cybersecurity Framework 2.0</a> is a practical guide to the framework I build programs around.</p>
+  </section>
+  </main>
+  <footer><p>Want me to speak to your team or at your event? Email <a href="mailto:jason@jasonbrown.us">jason@jasonbrown.us</a>.</p></footer>
+</div>
+</body>
+</html>
