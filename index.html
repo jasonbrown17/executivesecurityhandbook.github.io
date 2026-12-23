@@ -95,6 +95,8 @@
   .part ol { margin: 0; padding-left: 2rem; display: grid; gap: 0.45rem; }
   .part li { padding-left: 0.4rem; }
   .part li::marker { color: var(--teal); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .story { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 2rem; align-items: start; }
+  .story img { width: 100%; height: auto; border-radius: 18px; display: block; }
   .more { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.7rem; }
   .end { background: var(--surface-2); border-radius: 18px; padding: 2rem; }
   footer { color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--line); padding-top: 1.2rem; }
@@ -102,6 +104,8 @@
     .wrap { gap: 3rem; }
     .hero, .part { grid-template-columns: minmax(0, 1fr); }
     .hero { gap: 2rem; }
+    .story { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+    .story img { width: 140px; }
     .volume { width: 190px; }
     .volume strong { font-size: 1.15rem; }
     .end { padding: 1.4rem; }
@@ -135,9 +139,14 @@
   </section>
   <section>
     <h2>Why I wrote it</h2>
+    <div class="story">
+      <img src="jason-brown.jpg" width="480" height="480" alt="Jason Brown" loading="lazy">
+      <div>
     <p>I would not be where I am today without the help of others. Throughout my career, people have given me opportunities to better myself and helped me along the way. This book was my chance to give back.</p>
     <p>While working at Data Protection Partners, I was asked to help a company meet its cybersecurity objectives. I had to leave halfway through, but I still wanted to help. So I wrote this book for other people in that spot, to help them maneuver the intricacies of a business and get ahead on what they need for a program.</p>
     <p>I am also a big believer in open source, which is why I program (or at least attempt to) on the side. My code may not be the best, but I do try to <a href="https://github.com/jasonbrown17">offer it to others</a>.</p>
+      </div>
+    </div>
   </section>
   <section>
     <h2>Where I have done this</h2>

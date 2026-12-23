@@ -11,6 +11,7 @@ This is a single static page hosted on GitHub Pages. There is no build step. Edi
 | File | What it does |
 |---|---|
 | `index.html` | The whole page, including its styles |
+| `jason-brown.jpg` | My photo |
 | `og.jpg` | The preview image shown when the link is shared |
 | `sitemap.xml` | Tells search engines about the page |
 | `CNAME` | Sets the custom domain. Do not delete it, or the domain will stop working |
